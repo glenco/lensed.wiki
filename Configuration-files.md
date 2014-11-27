@@ -2,9 +2,9 @@ The usual method for passing input to lensed is a configuration file. This is a 
 
 ```ini
 ; data
-image   = observation.fits     ; the observed image, must be in units of counts/sec
-mask    = obs_mask.fits        ; an optional mask: pixel value of 0 means excluded
-gain    = 1800                 ; conversion factor from counts/sec to actual counts
+image   = observation.fits     ; the observed image in units of counts/sec
+mask    = obs_mask.fits        ; an optional mask, value 0 means excluded
+gain    = 1800                 ; conversion factor to actual counts
 offset  = 2.9633               ; flat-field offset in units of counts/sec
 
 ; options -- see `lensed -h`
