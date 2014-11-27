@@ -42,8 +42,8 @@ source.n   = unif(0.5, 7.5)
 source.f   = unif(0, 1)
 source.pa  = unif(0, pi)
 
-; This section assigns labels to parameters. This is
-; subsequently used for output purposes only. The
+; This section assigns labels to parameters. The labels
+; are subsequently used for output purposes only. The
 ; format is <id>.<param> = <label>, with the same notes
 ; regarding <id> and <param> as above.
 [labels]
