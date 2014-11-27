@@ -31,18 +31,18 @@ source = sersic
 ; and <prior> is a prior distribution.
 
 [priors]
-lens.x     = unif(45, 55)
-lens.y     = unif(45, 55)
-lens.r     = unif(12, 25)
-lens.f     = unif(0, 1)
-lens.pa    = unif(0, pi)
-source.x   = unif(40, 60)
-source.y   = unif(40, 60)
-source.r   = unif(0, 10)
-source.mag = unif(-5, 0)
-source.n   = unif(0.5, 7.5)
-source.f   = unif(0, 1)
-source.pa  = unif(0, pi)
+lens.x     = unif 45 55
+lens.y     = unif 45 55
+lens.r     = unif 12 25
+lens.f     = unif 0 1
+lens.pa    = unif 0 pi
+source.x   = unif 40 60
+source.y   = unif 40 60
+source.r   = unif 0 10
+source.mag = unif -5 0
+source.n   = unif 0.5 7.5
+source.f   = unif 0 1
+source.pa  = unif 0 pi
 
 ; This section assigns labels to parameters. The labels
 ; are subsequently used for output purposes only. The
