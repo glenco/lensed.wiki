@@ -18,6 +18,7 @@ outfile = true
 ; where <id> must be an unique identifier (see below),
 ; and <name> must correspond to an object in the kernel
 ; folder.
+
 [objects]
 host   = sersic
 lens   = sie
@@ -28,6 +29,7 @@ source = sersic
 ; where <id> is the object identifier from above,
 ; <param> must be a valid parameter for the object,
 ; and <prior> is a prior distribution.
+
 [priors]
 lens.x     = unif(45, 55)
 lens.y     = unif(45, 55)
@@ -46,6 +48,7 @@ source.pa  = unif(0, pi)
 ; are subsequently used for output purposes only. The
 ; format is <id>.<param> = <label>, with the same notes
 ; regarding <id> and <param> as above.
+
 [labels]
 lens.x     = x_L
 lens.y     = y_L
