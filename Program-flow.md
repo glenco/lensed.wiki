@@ -1,6 +1,3 @@
-Program flow
-============
-
 The following lists are step-by-step descriptions of how *lensed* operates.
 
 main
