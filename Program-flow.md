@@ -26,7 +26,7 @@ The `input` routine can be found in [input.c](../tree/master/src/input.c). It pa
     -   the option is marked as resolved
 -   arguments without leading dash are read as input files [[input/ini.c](../tree/master/src/ini.c)]
     -   input files are read as `key = value` pairs and parsed depending on the current group
-    -   if the group is `[options]`, items are given to the options parser (see above)
+    -   if the group is `[options]` or no group was set, items are given to the options parser (see above)
     -   if the group is `[objects]`, new objects (lenses and sources) are appended [[input/objects.c](../tree/master/src/input/objects.c)]
         -   a kernel is constructed to check whether the object is defined in the "kernel" folder
         -   the kernel is run to determine meta-data about the object (type, size of data structure, number of parameters)
