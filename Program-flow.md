@@ -1,4 +1,4 @@
-The following lists are step-by-step descriptions of how *lensed* operates.
+The following lists are step-by-step descriptions of how lensed operates.
 
 main
 ----
@@ -68,7 +68,7 @@ data
 ----
 
 Managing the data that is needed for a reconstruction is done in
-[lensed.c]](../tree/master/src/lensed.c), while the actual reading of the data
+[lensed.c](../tree/master/src/lensed.c), while the actual reading of the data
 happens in [data.c](../tree/master/src/data.c).
 
 -   The observed image is read.
@@ -86,6 +86,6 @@ quadrature rule
 
 The quadrature rule that is generated in this step will be used later on in the
 kernel code to numerically integrate the pixels of the reconstruction. The
-definition of the rule used is found in [quadrature.c](../tree/master/input).
+definition of the rule used is found in [quadrature.c](../tree/master/src/quadrature.c).
 
 
