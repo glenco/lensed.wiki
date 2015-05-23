@@ -1,50 +1,50 @@
-New models for lenses and sources can be added to Lensed by creating a new file with the model name and extensions `.cl` in the `kernel` folder.
+New models for lenses and sources can be added to Lensed by creating a new file with the model name and extension `.cl` in the `objects` folder.
 
 The file has to contain a number of fixed elements. Consider the following example implementation of a singular isothermal sphere lens.
 
 ```c
-// file: kernel/sis.cl
+// file: objects/sis.cl
 
-// the type of object
-OBJECT(sis) = LENS;
+// the type of object: LENS, SOURCE
+type = LENS;
 
 // the object parameters
-PARAMETERS(sis)
+params
 {
-    { "x" },
-    { "y" },
-    { "r" }
+    { "x" }, // x position
+    { "y" }, // y position
+    { "r" }  // Einstein radius
 };
 
 // the object data
 // the same rules as for a regular struct apply
-DATA(sis)
+data
 {
     float2 x; // lens position
     float r;  // Einstein radius
 };
 
 // a deflection function, since this is a lens
+// the first argument is the object data
 // the second argument is the image plane position
 // the source plane position should be returned
-DEFLECTION(sis, float2 x)
+static float2 deflection(constant data* this, float2 x)
 {
     // deflection for SIS
-    // the object data is accessed via `sis->`
-    return sis->r*normalize(x - sis->x);   
+    return this->r*normalize(x - this->x);   
 };
 
-// setter function for updated parameters
-// arguments are float values of the parameters
+// update object data for new parameters
+// first argument is the object data
+// further arguments are float values of the parameters
 // the order is the same as in the definition
-SET(sis, float x, float y, float r)
+static void set(global data* this, float x, float y, float r)
 {
     // lens position
-    // this is stored into the object data
-    sis->x = (float2)(x, y);
+    this->x = (float2)(x, y);
     
     // Einstein radius
-    sis->r = r;
+    this->r = r;
 };
 
 ```
