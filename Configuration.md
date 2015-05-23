@@ -7,7 +7,7 @@ The following options are known to Lensed:
 
 | Option     | Type          | Description                           | Default |
 |------------|---------------|---------------------------------------|--------:|
-| `gpu`      | `bool`        | Enable computations on GPU.           |  `true` |
+| `device`   | `string`      | Select computation device.            |  `gpu0` |
 | `output`   | `bool`        | Output results.                       |  `true` |
 | `root`     | `string`      | Root element for all output paths.    |         |
 | `image`    | `path`        | Input image, FITS file in counts/sec. |         |
